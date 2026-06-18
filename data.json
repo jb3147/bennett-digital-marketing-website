@@ -1,0 +1,28 @@
+{
+  "projects": [
+    {
+      "title": "Plano Emergency Plumber",
+      "description": "SEO-optimized rank & rent website generating qualified leads in Plano, TX.",
+      "image": "https://picsum.photos/id/106/600/400",
+      "status": "Live & Ranking"
+    },
+    {
+      "title": "Retired Side Hustles FB Page",
+      "description": "AI-powered passive income content reaching thousands daily.",
+      "image": "https://picsum.photos/id/201/600/400",
+      "status": "Monetized"
+    },
+    {
+      "title": "Golf Addiction Humor",
+      "description": "Viral meme page for weekend warriors.",
+      "image": "https://picsum.photos/id/180/600/400",
+      "status": "Growing Fast"
+    },
+    {
+      "title": "Just Maps Studio",
+      "description": "Etsy shop with personalized travel memory maps & infographics.",
+      "image": "https://picsum.photos/id/251/600/400",
+      "status": "New Launch"
+    }
+  ]
+}
